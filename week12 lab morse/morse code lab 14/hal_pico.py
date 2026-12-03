@@ -11,11 +11,11 @@ import photoresistor      # the fake photoresistor engine (used until USE_REAL)
 
 # Flip to True once a REAL photoresistor is wired to GP26. Nothing else in your
 # program changes - read_u16() keeps working the same way.
-USE_REAL = False
+USE_REAL = True
 
 # --- Pins --------------------------------------------------------------------
 ONBOARD_LED_PIN = 25           # the Pico 2's built-in LED (no wiring needed)
-TX_LED_PIN      = 25           # the LED we TRANSMIT on
+TX_LED_PIN      = 2          # the LED we TRANSMIT on
 LDR_ADC_PIN     = 26           # ADC0 - wire the photoresistor's AO pin here
 
 # Your calibrated on/off lines live here. 0 means NOT CALIBRATED yet.
