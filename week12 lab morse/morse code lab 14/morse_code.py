@@ -6,7 +6,7 @@
 # The DOT is the base unit. Everything else is a multiple of it (ITU ratios).
 # 200 ms makes the LED slow enough to READ BY EYE on Wokwi. Once your logic
 # works, lower DOT_MS to send faster.
-DOT_MS        = 400
+DOT_MS        = 300
 DASH_MS       = DOT_MS * 3     # a dash is 3 dots
 SYMBOL_GAP_MS = DOT_MS * 1     # gap between symbols INSIDE one letter
 LETTER_GAP_MS = DOT_MS * 3     # gap between letters
